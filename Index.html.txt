@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  
+  <!-- SEO หลัก -->
+  <title>krutoey | ภานุวัฒน์ สุวรรณกูฏ - ระบบจัดการชั้นเรียนครูเต้ย</title>
+  <meta name="description" content="ระบบจัดการชั้นเรียนครูเต้ย (krutoey) พัฒนาโดย ภานุวัฒน์ สุวรรณกูฏ เว็บแอปพลิเคชันสำหรับบริหารจัดการชั้นเรียนออนไลน์">
+  <meta name="keywords" content="ภานุวัฒน์ สุวรรณกูฏ, krutoey, ครูเต้ย, ระบบจัดการชั้นเรียนครูเต้ย, ระบบจัดการชั้นเรียน">
+  <meta name="author" content="ภานุวัฒน์ สุวรรณกูฏ">
+  <meta name="robots" content="index, follow">
+
+  <!-- สำหรับแชร์ลิงก์ลง Facebook / LINE -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="krutoey | ภานุวัฒน์ สุวรรณกูฏ - ระบบจัดการชั้นเรียนครูเต้ย">
+  <meta property="og:description" content="ระบบจัดการชั้นเรียนครูเต้ย (krutoey) โดย ภานุวัฒน์ สุวรรณกูฏ">
+
+  <!-- ข้อมูลโครงสร้าง (Structured Data) ช่วยให้ Google รู้จักชื่อผู้พัฒนาและระบบ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "krutoey - ระบบจัดการชั้นเรียนครูเต้ย",
+    "description": "ระบบจัดการชั้นเรียนครูเต้ย พัฒนาโดย ภานุวัฒน์ สุวรรณกูฏ",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "author": {
+      "@type": "Person",
+      "name": "ภานุวัฒน์ สุวรรณกูฏ",
+      "alternateName": ["ครูเต้ย", "krutoey"]
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #ffffff;
+    }
+    iframe {
+      width: 100%;
+      height: 100dvh;
+      border: none;
+      display: block;
+    }
+    .seo-content {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- เนื้อหาสำหรับ Googlebot เก็บคีย์เวิร์ด -->
+  <main class="seo-content">
+    <h1>krutoey - ระบบจัดการชั้นเรียนครูเต้ย โดย ภานุวัฒน์ สุวรรณกูฏ</h1>
+    <p>ยินดีต้อนรับสู่เว็บไซต์ krutoey ระบบจัดการชั้นเรียนครูเต้ย พัฒนาโดย ภานุวัฒน์ สุวรรณกูฏ เพื่ออำนวยความสะดวกในการบริหารจัดการชั้นเรียนออนไลน์</p>
+  </main>
+
+  <!-- แสดง Web App เต็มหน้าจอ -->
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbzNP7z5BpYdm56DJbGM-Xp7zppwTzQ6qbeIJuMp0cNIfc5ja0C7Kn7LYJCSRA2w--u25A/exec"
+    title="ระบบจัดการชั้นเรียนครูเต้ย - ภานุวัฒน์ สุวรรณกูฏ"
+    allow="camera; microphone; geolocation; fullscreen"
+    allowfullscreen>
+  </iframe>
+
+  <noscript>
+    <p>กรุณาเปิดใช้งาน JavaScript หรือ <a href="https://script.google.com/macros/s/AKfycbzNP7z5BpYdm56DJbGM-Xp7zppwTzQ6qbeIJuMp0cNIfc5ja0C7Kn7LYJCSRA2w--u25A/exec">คลิกที่นี่เพื่อเข้าสู่ระบบจัดการชั้นเรียนครูเต้ย</a></p>
+  </noscript>
+
+</body>
+</html>
